@@ -25,6 +25,9 @@ My wet lab foundation in PCR, microbial DNA analysis, MRSA (mecA gene), EBV sero
  **Nextflow Ambassador** · [Seqera](https://seqera.io/)
 > Promoting reproducible, scalable bioinformatics workflows and supporting the global Nextflow community.
 
+ **Nextflow Pipeline Developer** · [nf-core/pathogenepidemiology](https://github.com/nf-core/pathogenepidemiology)
+> Contributing to a profile-based Nextflow pipeline for the genomic epidemiological analysis of pathogens (in development).
+
  **Co-founder** · [Nigerian Pathogen Genomics Group](https://github.com/Nigerian-Pathogen-Genomics-Group)
 > Building a community of researchers and scientists across Nigeria through outreach, hands-on bioinformatics training, and collaborative genomics projects that lead to publications.
 
@@ -121,8 +124,7 @@ Built with Amazon PartyRock (AWS AI & ML Scholars Program · Udacity). Paste any
 ## Currently
 
 -  **Nextflow Ambassador** @ [Seqera](https://seqera.io/) - building community, one pipeline at a time
--  **Bioinformatics Instructor** @ [STaiMIC](https://github.com/STaiMIC) - teaching nf-core/sarek and nf-core/ampliseq to an international cohort
--  **BugSigDB Curator** @ [Bioconductor](https://www.bioconductor.org/) - standardising microbiome signatures for global reuse
+-  **Co-founder** @ [Nigerian Pathogen Genomics Group](https://github.com/Nigerian-Pathogen-Genomics-Group) - building a community for pathogen genomics across Nigeria
 -  Actively seeking a **PhD position** in microbial bioinformatics and metagenomics
 
 ---
